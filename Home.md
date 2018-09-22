@@ -27,3 +27,9 @@ Monitoring
 - nivel de toxicitate
 - calitatea apei
 - zone cu parcari
+
+Live Data:
+- creat nod mqtt cu credentiale Vegacomp si subscris la 
+
+Team:
+Victor Kaznovsky 0721954358
