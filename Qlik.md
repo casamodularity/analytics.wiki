@@ -1,0 +1,3 @@
+# Qlik
+## QlikSense
+## QlikView
