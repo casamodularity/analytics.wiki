@@ -33,3 +33,8 @@ Live Data:
 
 Team:
 Victor Kaznovsky 0721954358
+
+
+Resources:
+1.  https://cookbook.nodered.org/mqtt/connect-to-broker
+1.  https://mydevices.com/
