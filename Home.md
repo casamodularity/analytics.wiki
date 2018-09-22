@@ -26,4 +26,4 @@ Monitoring
 - optimizare temperatura
 - nivel de toxicitate
 - calitatea apei
-- 
+- zone cu parcari
