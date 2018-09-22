@@ -10,3 +10,20 @@ Iar celelalte trei foldere le pui pe in folderul: C:\Users\<Documents>\Documents
 
 * https://wireframe.cc/
 * https://mockflow.com/
+
+
+Monitoring
+
+- calitate aer 
+- poluare fonica
+- sanatate
+- umiditate
+- ! gradul de infractionalitate din zona (NEC South America Argentina)
+- RPA
+- space optimisation & efficiency
+- statie meteo
+- GPS 
+- optimizare temperatura
+- nivel de toxicitate
+- calitatea apei
+- 
